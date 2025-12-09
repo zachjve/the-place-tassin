@@ -1,15 +1,38 @@
 @import "tailwindcss";
 
+@font-face {
+  font-family: "Sloop Script Pro";
+  src: url("/fonts/Sloop ScriptOne Regular.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --yellow: #f2cb6a;
+  --green-dark: #153a30;
+  --green-base: #1f5245;
+  --green-light: #2a6b5a;
+  --beige: #f1ebdf;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-yellow: var(--yellow);
+  --color-green-dark: var(--green-dark);
+  --color-green-base: var(--green-base);
+  --color-green-light: var(--green-light);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-josefin-sans: var(--font-josefin-sans);
+  --font-montserrat-normal: var(--font-montserrat-normal);
+  --font-montserrat-medium: var(--font-montserrat-medium);
+  --font-montserrat-light: var(--font-montserrat-light);
+  --font-montserrat-ultrabold: var(--font-montserrat-ultrabold);
+  --font-sloop-script-pro: "Sloop Script Pro", cursive;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -23,4 +46,69 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+.font-sloop-script {
+  font-family: var(--font-sloop-script-pro);
+}
+
+.font-montserrat-normal {
+  font-family: var(--font-montserrat-normal);
+}
+
+.font-montserrat-medium {
+  font-family: var(--font-montserrat-medium);
+}
+
+.font-montserrat-light {
+  font-family: var(--font-montserrat-light);
+}
+
+.font-montserrat-ultrabold {
+  font-family: var(--font-montserrat-ultrabold);
+}
+
+.font-josefin-sans {
+  font-family: var(--font-josefin-sans);
+}
+
+.text-green-base {
+  color: var(--green-base);
+}
+
+.text-yellow {
+  color: var(--yellow);
+}
+
+.bg-yellow {
+  background-color: var(--yellow);
+}
+
+.bg-beige {
+  background-color: var(--beige);
+}
+
+.logo-yellow {
+  filter: brightness(0) saturate(100%) invert(85%) sepia(45%) saturate(2000%) hue-rotate(5deg) brightness(1.1) contrast(0.9);
+}
+
+.bg-gradient-green {
+  background: linear-gradient(135deg, var(--green-dark) 0%, var(--green-base) 50%, var(--green-light) 100%);
+}
+
+.h-90vh {
+  height: 90vh;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-scroll {
+  animation: scroll 25s linear infinite;
 }

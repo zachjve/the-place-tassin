@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono, Josefin_Sans, Montserrat } from "next/font/google";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -10,6 +10,36 @@ const geistSans = Geist({
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
+});
+
+const josefinSans = Josefin_Sans({
+  variable: "--font-josefin-sans",
+  subsets: ["latin"],
+  weight: ["400"],
+});
+
+const montserratNormal = Montserrat({
+  variable: "--font-montserrat-normal",
+  subsets: ["latin"],
+  weight: ["400"],
+});
+
+const montserratMedium = Montserrat({
+  variable: "--font-montserrat-medium",
+  subsets: ["latin"],
+  weight: ["500"],
+});
+
+const montserratLight = Montserrat({
+  variable: "--font-montserrat-light",
+  subsets: ["latin"],
+  weight: ["300"],
+});
+
+const montserratUltraBold = Montserrat({
+  variable: "--font-montserrat-ultrabold",
+  subsets: ["latin"],
+  weight: ["900"],
 });
 
 export const metadata: Metadata = {
@@ -25,7 +55,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} ${josefinSans.variable} ${montserratNormal.variable} ${montserratMedium.variable} ${montserratLight.variable} ${montserratUltraBold.variable} antialiased`}
       >
         {children}
       </body>
