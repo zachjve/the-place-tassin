@@ -1,6 +1,10 @@
 import Hero from "@/components/Hero";
 import Header from "@/components/Header";
 import AboutSection from "@/components/AboutSection";
+import HorairesSection from "@/components/HorairesSection";
+import WhySection from "@/components/WhySection";
+import CTA from "@/components/CTA";
+import Footer from "@/components/Footer";
 
 export default function Home() {
   return (
@@ -8,6 +12,10 @@ export default function Home() {
       <Header />
       <Hero />
       <AboutSection />
+      <HorairesSection />
+      <WhySection />
+      <CTA />
+      <Footer />
     </div>
   );
 }

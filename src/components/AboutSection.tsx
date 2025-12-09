@@ -5,17 +5,10 @@ export default function AboutSection() {
   return (
     <section className="w-full bg-beige pt-20 md:pt-28 pb-24 md:pb-32">
       <div className="container mx-auto px-6 md:px-8">
-        {/* Titre principal */}
-        <div className="text-center mb-20 md:mb-28 max-w-6xl mx-auto">
-          <h2 className="text-5xl md:text-6xl lg:text-7xl font-sloop-script text-black mb-4">
-            Bienvenue
-          </h2>
-          <p className="text-lg md:text-xl text-black font-montserrat-light leading-relaxed">
-            The Place est un espace dédié au bien-être et à la santé, où le Pilates 
-            rencontre le drainage lymphatique pour vous offrir une expérience unique 
-            de relaxation et de renforcement.
-          </p>
-        </div>
+        {/* Titre de section */}
+        <h2 className="text-5xl md:text-6xl lg:text-7xl font-sloop-script text-black text-center mb-20 md:mb-28">
+          Nos Services
+        </h2>
 
         {/* Section 1: Image à gauche, texte à droite */}
         <div className="grid md:grid-cols-2 gap-0 items-center">
